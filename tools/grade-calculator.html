@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weighted Grade Calculator and Final Exam Grade Calculator | Lindenbyte</title>
+<meta name="description" content="Free weighted grade calculator: enter scores and weights to get your current grade and the score you need on the final exam. No sign-up.">
+<link rel="canonical" href="https://lindenbyte-studio.github.io/tools/grade-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lindenbyte">
+<meta property="og:title" content="Weighted Grade Calculator and Final Exam Grade Calculator | Lindenbyte">
+<meta property="og:description" content="Free weighted grade calculator: enter scores and weights to get your current grade and the score you need on the final exam. No sign-up.">
+<meta property="og:url" content="https://lindenbyte-studio.github.io/tools/grade-calculator.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Lindenbyte</a>
+<nav><a href="../index.html#actors">Actors</a><a href="../tutorials.html">Tutorials</a><a href="../templates/index.html">Spreadsheets</a><a href="../index.html#tools">Free calculators</a><a href="https://apify.com/lindenbyte">Apify Store</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Weighted Grade and Final Grade Calculator</h1>
+<p class="lead">Enter your scores and category weights to see your current grade and what you need on the final exam.</p>
+<p class="small muted noprint">Free, no sign-up. The numbers you type stay in your browser. The values shown are an example.</p>
+<form class="calc" id="grades" autocomplete="off"><div class="scroll"><table id="gr"><thead><tr><th>Category</th><th>Score (%)</th><th>Weight (%)</th></tr></thead><tbody><tr><td><input type="text" data-k="name" aria-label="Category name" value="Homework"></td><td><input type="text" inputmode="decimal" data-k="score" aria-label="Score percent" value="92"></td><td><input type="text" inputmode="decimal" data-k="weight" aria-label="Weight percent" value="20"></td></tr><tr><td><input type="text" data-k="name" aria-label="Category name" value="Quizzes"></td><td><input type="text" inputmode="decimal" data-k="score" aria-label="Score percent" value="85"></td><td><input type="text" inputmode="decimal" data-k="weight" aria-label="Weight percent" value="20"></td></tr><tr><td><input type="text" data-k="name" aria-label="Category name" value="Midterm"></td><td><input type="text" inputmode="decimal" data-k="score" aria-label="Score percent" value="78"></td><td><input type="text" inputmode="decimal" data-k="weight" aria-label="Weight percent" value="30"></td></tr><tr><td><input type="text" data-k="name" aria-label="Category name" value=""></td><td><input type="text" inputmode="decimal" data-k="score" aria-label="Score percent" value=""></td><td><input type="text" inputmode="decimal" data-k="weight" aria-label="Weight percent" value=""></td></tr></tbody></table></div><button type="button" id="add">Add row</button><button type="button" id="clear">Clear</button><div class="opts"><label for="fweight">Final exam weight (%)<input id="fweight" type="text" inputmode="decimal" value="30" placeholder=""></label><label for="target">Grade you want (%)<input id="target" type="text" inputmode="decimal" value="85" placeholder=""></label></div><div class="res" aria-live="polite"><p><strong>Current weighted grade: <span id="r-avg"></span></strong></p><p>Weight entered so far: <span id="r-weight"></span></p><p>Needed on the final: <span id="r-need"></span></p></div></form>
+<div class="free noprint"><p>Teaching a class? The gradebook spreadsheet does weighted grades for all students, with missing work and a report per student.</p><p><a href="../templates/teacher-gradebook-student-tracker.html">Teacher Gradebook Spreadsheet: Student Grade Tracker</a> (Excel and Google Sheets, $6.99) <a class="btn" href="https://lindenbyte.gumroad.com/l/trhujv">Buy on Gumroad</a></p></div>
+<h2>How a weighted grade works</h2>
+<p>Multiply each score by its weight, add the results, then divide by the total weight entered. With homework 92% (weight 20),
+quizzes 85% (weight 20) and a midterm of 78% (weight 30): (92 x 20 + 85 x 20 + 78 x 30) / 70 = 84%.</p>
+<p>Weights do not have to add up to 100. If part of the course is not graded yet, leave it out and you get your grade so far.</p>
+<h2>What do I need on the final?</h2>
+<p>Needed score = (target - current grade x (1 - final weight)) / final weight. With 84% now, a final worth 30% and a target of 85%:
+(85 - 84 x 0.70) / 0.30 = 87.34%, rounded up.</p>
+<p>This treats everything except the final as already graded at your current average. A result above 100% means the target is out of
+reach without extra credit.</p>
+<h2>Points instead of percent</h2>
+<p>Convert points first: 43 out of 50 points is 43 / 50 = 86%. Your school may round or drop low scores, so check the syllabus.</p>
+<p class="noprint">More free calculators: <a href="time-card-calculator.html">Time Card Calculator</a> &middot; <a href="debt-payoff-calculator.html">Debt Payoff Calculator: Snowball vs Avalanche</a></p>
+<script src="calc.js"></script><script src="ui.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Weighted Grade and Final Grade Calculator", "description": "Free weighted grade calculator: enter scores and weights to get your current grade and the score you need on the final exam. No sign-up.", "url": "https://lindenbyte-studio.github.io/tools/grade-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Built and maintained by Lindenbyte. Some content drafted with AI assistance.</p>
+<p><a href="https://apify.com/lindenbyte">Lindenbyte on Apify</a> &middot; <a href="https://dev.to/lindenbyte">Lindenbyte on dev.to</a> &middot; <a href="https://github.com/lindenbyte-studio">GitHub</a></p>
+<p class="small">Lindenbyte is an independent studio, not affiliated with Apify or with the data sources the Actors read.</p>
+</div></footer>
+</body>
+</html>

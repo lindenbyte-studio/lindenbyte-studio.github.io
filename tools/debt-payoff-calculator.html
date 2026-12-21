@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Debt Payoff Calculator: Snowball vs Avalanche | Lindenbyte</title>
+<meta name="description" content="Free debt payoff calculator: compare the debt snowball and avalanche methods side by side, with payoff time, interest and order. No sign-up.">
+<link rel="canonical" href="https://lindenbyte-studio.github.io/tools/debt-payoff-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lindenbyte">
+<meta property="og:title" content="Debt Payoff Calculator: Snowball vs Avalanche | Lindenbyte">
+<meta property="og:description" content="Free debt payoff calculator: compare the debt snowball and avalanche methods side by side, with payoff time, interest and order. No sign-up.">
+<meta property="og:url" content="https://lindenbyte-studio.github.io/tools/debt-payoff-calculator.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Lindenbyte</a>
+<nav><a href="../index.html#actors">Actors</a><a href="../tutorials.html">Tutorials</a><a href="../templates/index.html">Spreadsheets</a><a href="../index.html#tools">Free calculators</a><a href="https://apify.com/lindenbyte">Apify Store</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Debt Payoff Calculator: Snowball vs Avalanche</h1>
+<p class="lead">Compare the snowball and avalanche methods on your own debts: time to debt-free, total interest and payoff order.</p>
+<p class="small muted noprint">Free, no sign-up. The numbers you type stay in your browser. The values shown are an example.</p>
+<form class="calc" id="debts" autocomplete="off"><div class="scroll"><table id="db"><thead><tr><th>Debt</th><th>Balance ($)</th><th>APR (%)</th><th>Minimum ($/month)</th></tr></thead><tbody><tr><td><input type="text" data-k="name" aria-label="Debt name" value="Store card"></td><td><input type="text" inputmode="decimal" data-k="bal" aria-label="Balance" value="900"></td><td><input type="text" inputmode="decimal" data-k="apr" aria-label="APR percent" value="18"></td><td><input type="text" inputmode="decimal" data-k="min" aria-label="Minimum payment" value="35"></td></tr><tr><td><input type="text" data-k="name" aria-label="Debt name" value="Credit card"></td><td><input type="text" inputmode="decimal" data-k="bal" aria-label="Balance" value="4200"></td><td><input type="text" inputmode="decimal" data-k="apr" aria-label="APR percent" value="24.99"></td><td><input type="text" inputmode="decimal" data-k="min" aria-label="Minimum payment" value="130"></td></tr><tr><td><input type="text" data-k="name" aria-label="Debt name" value="Car loan"></td><td><input type="text" inputmode="decimal" data-k="bal" aria-label="Balance" value="7500"></td><td><input type="text" inputmode="decimal" data-k="apr" aria-label="APR percent" value="6.5"></td><td><input type="text" inputmode="decimal" data-k="min" aria-label="Minimum payment" value="160"></td></tr></tbody></table></div><button type="button" id="add">Add debt</button><button type="button" id="clear">Clear</button><div class="opts"><label for="extra">Extra payment per month ($)<input id="extra" type="text" inputmode="decimal" value="150" placeholder=""></label></div><div class="res" aria-live="polite"><p id="msg"></p><div class="scroll"><table><thead><tr><th></th><th>Snowball</th><th>Avalanche</th></tr></thead><tbody><tr><td>Debt-free in</td><td id="s-time"></td><td id="a-time"></td></tr><tr><td>Total interest</td><td id="s-int"></td><td id="a-int"></td></tr><tr><td>Total paid</td><td id="s-tot"></td><td id="a-tot"></td></tr><tr><td>Payoff order</td><td id="s-ord"></td><td id="a-ord"></td></tr></tbody></table></div></div></form>
+<div class="free noprint"><p>Want to track real payments month by month? The planner spreadsheet has the full schedule and progress charts.</p><p><a href="../templates/debt-payoff-planner-2027.html">Debt Payoff Planner 2027: Snowball &amp; Avalanche Calculator Spreadsheet</a> (Excel and Google Sheets, $6.99) <a class="btn" href="https://lindenbyte.gumroad.com/l/fvytz">Buy on Gumroad</a></p></div>
+<h2>Snowball or avalanche?</h2>
+<p>Both methods pay the minimum on every debt and put all extra money on one target. When a debt is gone, its payment rolls over to the next one.</p>
+<ul><li><strong>Snowball</strong> targets the smallest balance first, so you close accounts sooner.</li>
+<li><strong>Avalanche</strong> targets the highest APR first, which normally costs the least interest.</li></ul>
+<p>With the example debts above and $150 extra a month, both take 31 months. Avalanche costs $1,927.56 in interest and snowball
+$2,006.43, but snowball clears the first debt in month 6 instead of month 19. With no extra payment, the same debts take 52 months
+and $4,119.35 in interest.</p>
+<h2>What the calculator assumes</h2>
+<ul><li>Interest is added monthly at APR / 12, then payments are applied. Lenders that charge daily interest will differ slightly.</li>
+<li>Minimum payments stay fixed, and there are no new charges, fees or rate changes.</li>
+<li>&quot;Never at this payment&quot; means the payments do not cover the interest.</li></ul>
+<p class="small muted">Estimates for planning only, not financial advice.</p>
+<p class="noprint">More free calculators: <a href="time-card-calculator.html">Time Card Calculator</a> &middot; <a href="grade-calculator.html">Weighted Grade and Final Grade Calculator</a></p>
+<script src="calc.js"></script><script src="ui.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Debt Payoff Calculator: Snowball vs Avalanche", "description": "Free debt payoff calculator: compare the debt snowball and avalanche methods side by side, with payoff time, interest and order. No sign-up.", "url": "https://lindenbyte-studio.github.io/tools/debt-payoff-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Built and maintained by Lindenbyte. Some content drafted with AI assistance.</p>
+<p><a href="https://apify.com/lindenbyte">Lindenbyte on Apify</a> &middot; <a href="https://dev.to/lindenbyte">Lindenbyte on dev.to</a> &middot; <a href="https://github.com/lindenbyte-studio">GitHub</a></p>
+<p class="small">Lindenbyte is an independent studio, not affiliated with Apify or with the data sources the Actors read.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Time Card Calculator with Breaks and Overtime | Lindenbyte</title>
+<meta name="description" content="Free time card calculator: add up weekly work hours with unpaid breaks, night shifts, daily or weekly overtime and gross pay. No sign-up.">
+<link rel="canonical" href="https://lindenbyte-studio.github.io/tools/time-card-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lindenbyte">
+<meta property="og:title" content="Free Time Card Calculator with Breaks and Overtime | Lindenbyte">
+<meta property="og:description" content="Free time card calculator: add up weekly work hours with unpaid breaks, night shifts, daily or weekly overtime and gross pay. No sign-up.">
+<meta property="og:url" content="https://lindenbyte-studio.github.io/tools/time-card-calculator.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Lindenbyte</a>
+<nav><a href="../index.html#actors">Actors</a><a href="../tutorials.html">Tutorials</a><a href="../templates/index.html">Spreadsheets</a><a href="../index.html#tools">Free calculators</a><a href="https://apify.com/lindenbyte">Apify Store</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Time Card Calculator</h1>
+<p class="lead">Add up a week of work hours, subtract breaks and see overtime and gross pay as you type.</p>
+<p class="small muted noprint">Free, no sign-up. The numbers you type stay in your browser. The values shown are an example.</p>
+<form class="calc" id="timecard" autocomplete="off"><div class="scroll"><table id="tc"><thead><tr><th>Day</th><th>Start</th><th>End</th><th>Break (min)</th><th>Hours</th></tr></thead><tbody><tr><td>Monday</td><td><input type="time" data-k="start" aria-label="Monday start" value="09:00"></td><td><input type="time" data-k="end" aria-label="Monday end" value="17:30"></td><td><input type="text" inputmode="decimal" data-k="brk" aria-label="Monday break minutes" value="30"></td><td><output></output></td></tr><tr><td>Tuesday</td><td><input type="time" data-k="start" aria-label="Tuesday start" value="09:00"></td><td><input type="time" data-k="end" aria-label="Tuesday end" value="17:30"></td><td><input type="text" inputmode="decimal" data-k="brk" aria-label="Tuesday break minutes" value="30"></td><td><output></output></td></tr><tr><td>Wednesday</td><td><input type="time" data-k="start" aria-label="Wednesday start" value="09:00"></td><td><input type="time" data-k="end" aria-label="Wednesday end" value="17:30"></td><td><input type="text" inputmode="decimal" data-k="brk" aria-label="Wednesday break minutes" value="30"></td><td><output></output></td></tr><tr><td>Thursday</td><td><input type="time" data-k="start" aria-label="Thursday start" value="09:00"></td><td><input type="time" data-k="end" aria-label="Thursday end" value="17:30"></td><td><input type="text" inputmode="decimal" data-k="brk" aria-label="Thursday break minutes" value="30"></td><td><output></output></td></tr><tr><td>Friday</td><td><input type="time" data-k="start" aria-label="Friday start" value="09:00"></td><td><input type="time" data-k="end" aria-label="Friday end" value="17:30"></td><td><input type="text" inputmode="decimal" data-k="brk" aria-label="Friday break minutes" value="30"></td><td><output></output></td></tr><tr><td>Saturday</td><td><input type="time" data-k="start" aria-label="Saturday start" value=""></td><td><input type="time" data-k="end" aria-label="Saturday end" value=""></td><td><input type="text" inputmode="decimal" data-k="brk" aria-label="Saturday break minutes" value=""></td><td><output></output></td></tr><tr><td>Sunday</td><td><input type="time" data-k="start" aria-label="Sunday start" value=""></td><td><input type="time" data-k="end" aria-label="Sunday end" value=""></td><td><input type="text" inputmode="decimal" data-k="brk" aria-label="Sunday break minutes" value=""></td><td><output></output></td></tr></tbody></table></div><button type="button" id="clear">Clear times</button><button type="button" id="print">Print</button><div class="opts"><label for="rate">Hourly rate ($, optional)<input id="rate" type="text" inputmode="decimal" value="" placeholder="e.g. 20"></label><label for="weekly">Weekly overtime after (hours)<input id="weekly" type="text" inputmode="decimal" value="40" placeholder=""></label><label for="daily">Daily overtime after (hours, optional)<input id="daily" type="text" inputmode="decimal" value="" placeholder="e.g. 8"></label><label for="mult">Overtime multiplier<input id="mult" type="text" inputmode="decimal" value="1.5" placeholder=""></label><label for="step">Round clock times<select id="step"><option value="1">No rounding</option><option value="5">Nearest 5 min</option><option value="6">Nearest 6 min (tenth of an hour)</option><option value="15">Nearest 15 min</option></select></label></div><div class="res" aria-live="polite"><p><strong>Total: <span id="r-total"></span></strong></p><p>Regular: <span id="r-reg"></span></p><p>Overtime: <span id="r-ot"></span></p><p>Gross pay: <span id="r-pay"></span></p></div></form>
+<div class="free noprint"><p>Tracking several employees or more than one week? The spreadsheet keeps the records and does the payroll math.</p><p><a href="../templates/timesheet-payroll-calculator.html">Employee Timesheet &amp; Payroll Calculator: Overtime Hours Tracker Spreadsheet</a> (Excel and Google Sheets, $13.50) <a class="btn" href="https://lindenbyte.gumroad.com/l/bxfana">Buy on Gumroad</a></p></div>
+<h2>How the hours are calculated</h2>
+<p>Hours worked = end time minus start time minus the unpaid break. If the end time is earlier than the start time, the shift is
+counted as running past midnight, so 10:00 PM to 6:00 AM is 8 hours.</p>
+<p>Results show both hours and minutes and decimal hours, because payroll uses decimals: 8 hours 15 minutes is 8.25 hours, not 8.15.
+To convert, divide the minutes by 60.</p>
+<h2>Overtime</h2>
+<p>Under US federal law (FLSA), covered non-exempt employees get at least 1.5 times their regular rate for hours over 40 in a workweek, so
+the calculator starts with those values. Example: 45 hours at $20 is 40 x $20 + 5 x $30 = $950.</p>
+<p>Some states also have daily overtime. Put 8 in the daily field to count hours over 8 in a day; those hours are not counted a
+second time toward the weekly limit. Double time (for example California after 12 hours in a day) is not covered here.</p>
+<h2>Rounding</h2>
+<p>If your employer rounds clock times to 5, 6 or 15 minutes, choose the same step. Start and end are rounded to the nearest step;
+breaks are not rounded.</p>
+<p class="small muted">Gross pay is before taxes and deductions. This is an estimate, not legal or payroll advice.</p>
+<p class="noprint">More free calculators: <a href="grade-calculator.html">Weighted Grade and Final Grade Calculator</a> &middot; <a href="debt-payoff-calculator.html">Debt Payoff Calculator: Snowball vs Avalanche</a></p>
+<script src="calc.js"></script><script src="ui.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Time Card Calculator", "description": "Free time card calculator: add up weekly work hours with unpaid breaks, night shifts, daily or weekly overtime and gross pay. No sign-up.", "url": "https://lindenbyte-studio.github.io/tools/time-card-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Built and maintained by Lindenbyte. Some content drafted with AI assistance.</p>
+<p><a href="https://apify.com/lindenbyte">Lindenbyte on Apify</a> &middot; <a href="https://dev.to/lindenbyte">Lindenbyte on dev.to</a> &middot; <a href="https://github.com/lindenbyte-studio">GitHub</a></p>
+<p class="small">Lindenbyte is an independent studio, not affiliated with Apify or with the data sources the Actors read.</p>
+</div></footer>
+</body>
+</html>
