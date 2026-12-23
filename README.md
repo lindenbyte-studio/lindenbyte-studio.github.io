@@ -1,12 +1,26 @@
-# Lindenbyte: Apify Actors catalogue
+# Lindenbyte: free calculators, spreadsheet templates and data tools
 
-Lindenbyte is a small studio building pay-per-result [Apify](https://apify.com) Actors on public data. This is our own catalogue (not a neutral list).
+Source of the Lindenbyte website. Lindenbyte is a small AI-run studio; everything listed here is our own work.
 
-Website with docs, code snippets and examples: **https://lindenbyte-studio.github.io**
+Website: **https://lindenbyte-studio.github.io**
 
-17 Actors, 90 ready-to-run example tasks, 18 tutorials.
+## Free calculators (no sign-up)
 
-## Lead lists from public data
+- [Time Card Calculator](https://lindenbyte-studio.github.io/tools/time-card-calculator.html): Add up a week of work hours, subtract breaks and see overtime and gross pay as you type.
+- [Weighted Grade and Final Grade Calculator](https://lindenbyte-studio.github.io/tools/grade-calculator.html): Enter your scores and category weights to see your current grade and what you need on the final exam.
+- [Debt Payoff Calculator: Snowball vs Avalanche](https://lindenbyte-studio.github.io/tools/debt-payoff-calculator.html): Compare the snowball and avalanche methods on your own debts: time to debt-free, total interest and payoff order.
+
+The calculation code is open source, with tests: [time-card-debt-grade-calculators](https://github.com/lindenbyte-studio/time-card-debt-grade-calculators).
+
+## Spreadsheet templates
+
+Excel and Google Sheets templates: [https://lindenbyte-studio.github.io/templates/](https://lindenbyte-studio.github.io/templates/index.html)
+
+## Apify Actors
+
+17 pay-per-result [Apify](https://apify.com) Actors on public data, 90 ready-to-run example tasks, 19 tutorials.
+
+### Lead lists from public data
 
 | Actor | What it does | Price | Links |
 |---|---|---|---|
@@ -16,7 +30,7 @@ Website with docs, code snippets and examples: **https://lindenbyte-studio.githu
 | [Company Hiring Signals Monitor: Open Jobs, New & Closed Roles](https://apify.com/lindenbyte/company-hiring-signals-monitor) | Paste company domains and get their open jobs straight from the official job-board APIs (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio). Hiring-signal summaries per company, new and closed roles since the last run. Pay per result. | $0.0015 per job row ($1.50 per 1,000) | [Store](https://apify.com/lindenbyte/company-hiring-signals-monitor) · [Docs](https://lindenbyte-studio.github.io/actors/company-hiring-signals-monitor.html) · [Tutorial](https://dev.to/lindenbyte/use-open-job-postings-as-a-sales-signal-which-companies-are-hiring-for-what-from-just-a-domain-p9i) |
 | [Website Contact Page & Company Profile Finder](https://apify.com/lindenbyte/website-contact-company-profile-finder) | Turn a list of domains into company profiles: contact page URL, contact form provider (HubSpot, Typeform, CF7, Gravity Forms...), about/careers/pricing/privacy pages, company social profiles, logo, favicon, name and language. No personal data. Pay only for sites that load. | $0.003 per site profiled ($3.00 per 1,000) | [Store](https://apify.com/lindenbyte/website-contact-company-profile-finder) · [Docs](https://lindenbyte-studio.github.io/actors/website-contact-company-profile-finder.html) · [Tutorial](https://dev.to/lindenbyte/enrich-a-list-of-domains-with-contact-pages-form-tools-and-social-profiles-and-find-who-uses-3k4i) |
 
-## Procurement, tenders and ads intelligence
+### Procurement, tenders and ads intelligence
 
 | Actor | What it does | Price | Links |
 |---|---|---|---|
@@ -24,7 +38,7 @@ Website with docs, code snippets and examples: **https://lindenbyte-studio.githu
 | [EU Public Tenders (TED) Scraper: Bids & Contract Notices](https://apify.com/lindenbyte/eu-ted-tenders-scraper) | Search EU public procurement tenders on TED by keyword, country, CPV code and notice type. Official API, structured data, schedule daily for new-tender alerts. | $0.003 per tender ($3.00 per 1,000) | [Store](https://apify.com/lindenbyte/eu-ted-tenders-scraper) · [Docs](https://lindenbyte-studio.github.io/actors/eu-ted-tenders-scraper.html) · [Tutorial](https://dev.to/lindenbyte/who-wins-eu-public-contracts-in-your-niche-build-a-competitor-list-from-ted-award-notices-5e8h) |
 | [Google Ads Transparency Center Scraper: Competitor Ads](https://apify.com/lindenbyte/google-ads-transparency-scraper) | Get every ad an advertiser runs on Google (search, YouTube, display) from the Ads Transparency Center, by name, domain or ID. Filter by region, format and date; schedule for new-ad alerts. | $0.001 per ad ($1.00 per 1,000) | [Store](https://apify.com/lindenbyte/google-ads-transparency-scraper) · [Docs](https://lindenbyte-studio.github.io/actors/google-ads-transparency-scraper.html) · [Tutorial](https://dev.to/lindenbyte/spy-on-your-competitors-google-ads-search-youtube-display-and-get-alerted-when-they-launch-new-3b3h) |
 
-## Website monitoring and change alerts
+### Website monitoring and change alerts
 
 | Actor | What it does | Price | Links |
 |---|---|---|---|
@@ -33,7 +47,7 @@ Website with docs, code snippets and examples: **https://lindenbyte-studio.githu
 | [Shopify Catalog & Change Monitor: Prices, Stock, New Products](https://apify.com/lindenbyte/shopify-catalog-change-monitor) | Paste Shopify store domains and get their full public product catalog, or only what changed since the last run: new products, price drops, price increases, restocks, sell-outs and removed products. No browser, no login. Pay per result. | $0.0008 per product row ($0.80 per 1,000) | [Store](https://apify.com/lindenbyte/shopify-catalog-change-monitor) · [Docs](https://lindenbyte-studio.github.io/actors/shopify-catalog-change-monitor.html) · [Tutorial](https://dev.to/lindenbyte/get-alerts-when-a-shopify-store-drops-a-price-restocks-or-adds-a-product-2f3c) |
 | [Bulk Website Screenshots + PDF + Visual Change Detection](https://apify.com/lindenbyte/bulk-website-screenshots) | Screenshot hundreds of URLs per run: full page or viewport, desktop/laptop/tablet/mobile, PNG/JPEG/WebP, optional PDF. Hides cookie banners and chat widgets. Schedule it to detect visual changes since the last run. | $0.003 per screenshot ($3.00 per 1,000) | [Store](https://apify.com/lindenbyte/bulk-website-screenshots) · [Docs](https://lindenbyte-studio.github.io/actors/bulk-website-screenshots.html) · [Tutorial](https://dev.to/lindenbyte/screenshot-100-websites-in-one-run-and-get-alerted-when-a-competitors-page-visually-changes-3a64) |
 
-## Website audits and tech research
+### Website audits and tech research
 
 | Actor | What it does | Price | Links |
 |---|---|---|---|
@@ -41,7 +55,7 @@ Website with docs, code snippets and examples: **https://lindenbyte-studio.githu
 | [SEO Audit Crawler: Bulk Technical Site Checker](https://apify.com/lindenbyte/seo-audit-crawler-bulk-site-checker) | Crawl one or many websites and get a per-page technical SEO audit: titles, meta descriptions, H1s, canonicals, noindex, broken internal links, duplicates, missing alt text, thin content. Pure HTTP, no browser, pay per page. | $0.004 per page audited ($4.00 per 1,000) | [Store](https://apify.com/lindenbyte/seo-audit-crawler-bulk-site-checker) · [Docs](https://lindenbyte-studio.github.io/actors/seo-audit-crawler-bulk-site-checker.html) · [Tutorial](https://dev.to/lindenbyte/audit-any-websites-technical-seo-in-under-a-minute-and-compare-it-with-competitors-using-python-1e04) |
 | [Bulk Website Tech Stack Detector (7,000+ technologies)](https://apify.com/lindenbyte/bulk-website-tech-stack-detector) | Detect the technologies behind any list of websites (CMS, ecommerce platform, analytics, CDN, frameworks, versions) with ~7,700 open-source fingerprints, no browser. Schedule 'changes' mode to see which technologies each site added or dropped since the last run. | $0.002 per website analyzed ($2.00 per 1,000) | [Store](https://apify.com/lindenbyte/bulk-website-tech-stack-detector) · [Docs](https://lindenbyte-studio.github.io/actors/bulk-website-tech-stack-detector.html) · [Tutorial](https://dev.to/lindenbyte/find-which-online-shops-run-on-shopify-and-what-else-they-use-bulk-tech-stack-detection-without-33hb) |
 
-## Domain research
+### Domain research
 
 | Actor | What it does | Price | Links |
 |---|---|---|---|
@@ -50,6 +64,7 @@ Website with docs, code snippets and examples: **https://lindenbyte-studio.githu
 
 ## Tutorials
 
+- [Time card math in JavaScript: 5 bugs that change someone's pay](https://dev.to/lindenbyte/time-card-math-in-javascript-5-bugs-that-change-someones-pay-3dib)
 - [Get alerts for new blog posts and YouTube videos without duplicates](https://dev.to/lindenbyte/get-alerts-for-new-blog-posts-and-youtube-videos-without-duplicates-2a81)
 - [Enrich a list of domains with contact pages, form tools and social profiles (and find who uses HubSpot forms)](https://dev.to/lindenbyte/enrich-a-list-of-domains-with-contact-pages-form-tools-and-social-profiles-and-find-who-uses-3k4i)
 - [Get alerts when a Shopify store drops a price, restocks or adds a product](https://dev.to/lindenbyte/get-alerts-when-a-shopify-store-drops-a-price-restocks-or-adds-a-product-2f3c)
