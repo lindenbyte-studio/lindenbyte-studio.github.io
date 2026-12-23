@@ -18,7 +18,7 @@ Excel and Google Sheets templates: [https://lindenbyte-studio.github.io/template
 
 ## Apify Actors
 
-17 pay-per-result [Apify](https://apify.com) Actors on public data, 90 ready-to-run example tasks, 19 tutorials.
+17 pay-per-result [Apify](https://apify.com) Actors on public data, 90 ready-to-run example tasks, 20 tutorials.
 
 ### Lead lists from public data
 
@@ -64,6 +64,7 @@ Excel and Google Sheets templates: [https://lindenbyte-studio.github.io/template
 
 ## Tutorials
 
+- [2026 has two IRS mileage rates: spreadsheet formulas that pick the right one](https://dev.to/lindenbyte/2026-has-two-irs-mileage-rates-spreadsheet-formulas-that-pick-the-right-one-500g)
 - [Time card math in JavaScript: 5 bugs that change someone's pay](https://dev.to/lindenbyte/time-card-math-in-javascript-5-bugs-that-change-someones-pay-3dib)
 - [Get alerts for new blog posts and YouTube videos without duplicates](https://dev.to/lindenbyte/get-alerts-for-new-blog-posts-and-youtube-videos-without-duplicates-2a81)
 - [Enrich a list of domains with contact pages, form tools and social profiles (and find who uses HubSpot forms)](https://dev.to/lindenbyte/enrich-a-list-of-domains-with-contact-pages-form-tools-and-social-profiles-and-find-who-uses-3k4i)
